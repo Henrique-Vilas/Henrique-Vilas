@@ -30,11 +30,11 @@ Crio sites que vendem, agentes de IA que atendem no WhatsApp e automações que 
 | Projeto | O que é | Stack |
 |---|---|---|
 | [**alerta-casas-reveillon**](https://github.com/Henrique-Vilas/alerta-casas-reveillon) | Robô que procura casas no Airbnb a cada 30 min e manda as novas no WhatsApp | Python · GitHub Actions |
-| [**Gerador**](https://github.com/Henrique-Vilas/Gerador) | Gerador de escala mensal de funcionários, com exportação em PDF e envio pelo WhatsApp | Vue 3 · Vite · Tailwind |
-| [**LuzdeCadaVerso**](https://github.com/Henrique-Vilas/LuzdeCadaVerso) | Landing page de vendas de um ebook devocional | HTML · CSS |
-| [**consultoria-impar**](https://github.com/Henrique-Vilas/consultoria-impar) | Site de uma consultoria de engenharia e segurança do trabalho (SP), focado em gerar orçamentos | HTML · CSS · Vercel |
-| [**EscalaNova**](https://github.com/Henrique-Vilas/EscalaNova) | Gerador de escala de trabalho em um único arquivo, roda direto no navegador | HTML · JS |
-| [**thumbJs_pronto**](https://github.com/Henrique-Vilas/thumbJs_pronto) | Pré-visualizador de thumbnails: arraste a imagem e veja como ela fica antes de publicar | JavaScript |
+| [**Gerador**](https://github.com/Henrique-Vilas/Gerador) · [demo](https://escalafacil.vercel.app) | Gerador de escala mensal de funcionários, com exportação em PDF e envio pelo WhatsApp | Vue 3 · Vite · Tailwind |
+| [**LuzdeCadaVerso**](https://github.com/Henrique-Vilas/LuzdeCadaVerso) · [ver site](https://luzdecadaverso.vercel.app) | Landing page de vendas de um ebook devocional | HTML · CSS |
+| [**consultoria-impar**](https://github.com/Henrique-Vilas/consultoria-impar) · [ver site](https://consultoria-impar.vercel.app) | Site de uma consultoria de engenharia e segurança do trabalho (SP), focado em gerar orçamentos | HTML · CSS · Vercel |
+| [**EscalaNova**](https://github.com/Henrique-Vilas/EscalaNova) · [demo](https://escalanova.vercel.app) | Gerador de escala de trabalho em um único arquivo, roda direto no navegador | HTML · JS |
+| [**thumbJs_pronto**](https://github.com/Henrique-Vilas/thumbJs_pronto) · [demo](https://thumb-js-pronto.vercel.app) | Pré-visualizador de thumbnails: arraste a imagem e veja como ela fica antes de publicar | JavaScript |
 | [**estudos**](https://github.com/Henrique-Vilas/estudos) | Exercícios de faculdade e cursos (C/C++, Python, JS) organizados por linguagem | C · C++ · Python · JS |
 
 ---
